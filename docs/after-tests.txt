@@ -1,0 +1,624 @@
+
+
+  TableEditor#buildGrid()
+    [32m✔[39m Should build test table 1 correctly
+    [32m✔[39m Should build test table 2 correctly
+    [32m✔[39m Should build test table 3 correctly
+    [32m✔[39m Should build test table 4 correctly
+
+  Utility#classifySaveError()
+    [32m✔[39m should classify EPERM as "permission"
+    [32m✔[39m should classify EACCES as "permission"
+    [32m✔[39m should classify EBUSY as "locked"
+    [32m✔[39m should classify ENOSPC as "disk-full"
+    [32m✔[39m should classify ENOENT as "missing-folder"
+    [32m✔[39m should classify EROFS as "read-only-drive"
+    [32m✔[39m should classify EIO as "unknown"
+    [32m✔[39m should handle values that are not errors
+    [32m✔[39m should classify a real write into a missing folder
+
+  DocumentsProvider#ClosedTabHistory
+    [32m✔[39m reopens tabs in reverse order of closing
+    [32m✔[39m keeps separate histories per window
+    [32m✔[39m returns undefined for unknown windows
+    [32m✔[39m moves a file that is closed again to the top instead of duplicating it
+    [32m✔[39m forgets the oldest entries beyond the maximum size
+    [32m✔[39m skips and drops files that are no longer available
+    [32m✔[39m removes single entries and clears windows
+
+  SearchProvider#compileBooleanQuery()
+    [32m✔[39m should compile "boat ship" correctly.
+    [32m✔[39m should compile "boat | ship" correctly.
+    [32m✔[39m should compile ""boat ship"" correctly.
+    [32m✔[39m should compile "test | done rendering" correctly.
+    [32m✔[39m should compile "sovereignty | "state of exception" Agamben" correctly.
+    [32m✔[39m should compile ""sovereign decision" !"Carl Schmitt"" correctly.
+    [32m✔[39m should compile "this should turn out "really" boring!" correctly.
+    [32m✔[39m should compile "" correctly.
+
+  SearchProvider#searchFileBoolean()
+    [32m✔[39m should return correct count excerpt of simple search
+    [32m✔[39m should return correct count excerpt of NOT search
+    [32m✔[39m should return correct count excerpt of OR search
+    [32m✔[39m should return correct count excerpt of AND search (two words are present)
+    [32m✔[39m should return correct count excerpt of AND search (only one word is present)
+
+  Utility#counter()
+    [32m✔[39m 1. should return 0 words (en)
+    [32m✔[39m 1. should return 0 characters (en)
+    [32m✔[39m 2. should return 2 words (en)
+    [32m✔[39m 2. should return 10 characters (en)
+    [32m✔[39m 3. should return 3 words (en)
+    [32m✔[39m 3. should return 16 characters (en)
+    [32m✔[39m 4. should return 0 words (en)
+    [32m✔[39m 4. should return 0 characters (en)
+    [32m✔[39m 5. should return 3 words (en)
+    [32m✔[39m 5. should return 11 characters (en)
+    [32m✔[39m 6. should return 0 words (en)
+    [32m✔[39m 6. should return 0 characters (en)
+    [32m✔[39m 7. should return 6 words (en)
+    [32m✔[39m 7. should return 34 characters (en)
+    [32m✔[39m 8. should return 12 words (en)
+    [32m✔[39m 8. should return 71 characters (en)
+    [32m✔[39m 9. should return 9 words (en)
+    [32m✔[39m 9. should return 35 characters (en)
+    [32m✔[39m 10. should return 5 words (ja)
+    [32m✔[39m 10. should return 8 characters (ja)
+    [32m✔[39m 11. should return 5 words (ja)
+    [32m✔[39m 11. should return 12 characters (ja)
+    [32m✔[39m 12. should return 5 words (ja)
+    [32m✔[39m 12. should return 15 characters (ja)
+    [32m✔[39m 13. should return 6 words (ja)
+    [32m✔[39m 13. should return 22 characters (ja)
+
+  Utility#cssSafeString()
+    [32m✔[39m should sanitize "some arbitrary text" to "some-arbitrary-text"
+    [32m✔[39m should sanitize "some-text-but-with-✅" to "some-text-but-with-"
+    [32m✔[39m should sanitize "" to ""
+    [32m✔[39m should sanitize "99-air-balloons" to "_9-air-balloons"
+    [32m✔[39m should sanitize "--looks-like-a-var" to "__looks-like-a-var"
+    [32m✔[39m should sanitize "-1—up" to "__up"
+
+  CiteprocProvider#LoadDatabase()
+    [32m✔[39m 1. should parse the biblatex content correctly
+    [32m✔[39m 1. should parse the biblatex content correctly
+
+  Utility#disambiguateFile()
+    [32m✔[39m should return the same path if the file does not yet exist
+    [32m✔[39m  1. should generate a new filename
+    [32m✔[39m  2. should generate a new filename (41ms)
+    [32m✔[39m  3. should generate a new filename
+    [32m✔[39m  4. should generate a new filename
+    [32m✔[39m  5. should generate a new filename
+    [32m✔[39m  6. should generate a new filename
+    [32m✔[39m  7. should generate a new filename
+    [32m✔[39m  8. should generate a new filename
+    [32m✔[39m  9. should generate a new filename
+    [32m✔[39m 10. should generate a new filename
+    [32m✔[39m should correctly count 11 files in the folder
+    [32m✔[39m should disambiguate a path regardless of whether it's a file or folder
+
+  Modules#DocumentTree
+    [32m✔[39m should successfully create a tree
+    [32m✔[39m should successfully serialize itself to JSON
+    [32m✔[39m should successfully deserialize from JSON
+Replacing this leaf with a new branch as the tree node
+    [32m✔[39m should correctly add splits to the tree
+
+  Utility#extractBibTexAttachments()
+    [32m✔[39m should successfully parse a valid BibTex file
+    [32m✔[39m should throw an error due to invalid BibTex entries
+
+  Utility#extractLinefeed()
+    [32m✔[39m should detect \n as the linefeed
+    [32m✔[39m should detect \n as the linefeed
+    [32m✔[39m should detect \r\n as the linefeed
+    [32m✔[39m should detect \r\n as the linefeed
+    [32m✔[39m should detect \r as the linefeed
+    [32m✔[39m should detect \n\r as the linefeed
+    [32m✔[39m should detect \n\r as the linefeed
+    [32m✔[39m should detect \r\n as the linefeed
+    [32m✔[39m should detect \n as the linefeed
+
+  extractYamlFrontmatter()
+    [32m✔[39m extracts no frontmatter
+    [32m✔[39m extracts the existing frontmatter
+    [32m✔[39m extracts the existing frontmatter
+    [32m✔[39m extracts no frontmatter
+
+  Utility#findObject()
+    [32m✔[39m should return the correct object
+    [32m✔[39m should return the correct object
+    [32m✔[39m should return undefined
+    [32m✔[39m should return the correct object
+
+  formatDate()
+    [32m✔[39m formats the date February 9, 2022 at 10:59 AM
+    [32m✔[39m formats the date 9. Februar 2022 um 10:59
+    [32m✔[39m formats the date January 1, 1970 at 12:00 AM
+    [32m✔[39m formats the date 23 min. ago
+    [32m✔[39m formats the date vor 23 Min.
+    [32m✔[39m formats the date 2 hr. ago
+    [32m✔[39m formats the date vor 2 Std.
+
+  DirectedGraph
+    [32m✔[39m should contain 6 vertices
+    [32m✔[39m should contain 9 arcs
+    [32m✔[39m should contain 1 component
+    [32m✔[39m should now contain 9 vertices
+    [32m✔[39m should now contain 3 isolates
+    [32m✔[39m should now contain 4 components
+    [32m✔[39m should contain 3 components
+    [32m✔[39m should contain not add duplicate vertices
+
+  Utility#hash()
+    [32m✔[39m should return the value 0
+    [32m✔[39m should return the value 49
+    [32m✔[39m should return the value 50
+    [32m✔[39m should return the value 97
+    [32m✔[39m should return the value 3105
+    [32m✔[39m should return the value 3556498
+    [32m✔[39m should return the value -1238814210
+
+  Utility#ignorePath()
+    [32m✔[39m should return false for "notes.md"
+    [32m✔[39m should return false for "some/dir/notes.md"
+    [32m✔[39m should return true for ".ztr-directory"
+    [32m✔[39m should return true for ".DS_Store"
+    [32m✔[39m should return true for "app.asar"
+    [32m✔[39m should return true for "some/dir/app.asar"
+    [32m✔[39m should return true for "C:\Users\dir\app.asar"
+    [32m✔[39m should return true for "some/dir/app.asar/index.js"
+    [32m✔[39m should return false for "foo.asar.md"
+
+  Utility#isFunction()
+    [32m✔[39m should return true for function(){return"something"}
+    [32m✔[39m should return true for ()=>{return"hello"}
+    [32m✔[39m should return true for ()=>{return"world"}
+    [32m✔[39m should return false for A string
+    [32m✔[39m should return false for -1234
+
+  Utility#isPathInside()
+    [32m✔[39m "/home/foo/notes/a.md" inside "/home/foo/notes" should be true
+    [32m✔[39m "/home/foo/notes/sub/deep/a.md" inside "/home/foo/notes" should be true
+    [32m✔[39m "/home/foo/notes-old/a.md" inside "/home/foo/notes" should be false
+    [32m✔[39m "/home/foo/notes2" inside "/home/foo/notes" should be false
+    [32m✔[39m "/work-2/file.md" inside "/work" should be false
+    [32m✔[39m "/home/foo/notes" inside "/home/foo/notes" should be true
+    [32m✔[39m "/home/foo/notes" inside "/home/foo/notes" (strict) should be false
+    [32m✔[39m "/home/foo/notes/a.md" inside "/home/foo/notes/" should be true
+    [32m✔[39m "/home/foo/notes/" inside "/home/foo/notes" should be true
+    [32m✔[39m "/home/foo" inside "/home/foo/notes" should be false
+    [32m✔[39m "/etc/hosts" inside "/" should be true
+    [32m✔[39m "C:\Users\me\a.md" inside "C:\" should be true
+    [32m✔[39m "C:\Users\me\Notes\a.md" inside "C:\Users\me\Notes" should be true
+    [32m✔[39m "C:\Users\me\Notes\a.md" inside "C:/Users/me/Notes" should be true
+    [32m✔[39m "c:\users\me\notes\a.md" inside "C:\Users\me\Notes" should be true
+    [32m✔[39m "C:\Users\me\Notes-Old\a.md" inside "C:\Users\me\Notes" should be false
+    [32m✔[39m "D:\Notes\a.md" inside "C:\Notes" should be false
+    [32m✔[39m "\\server\share\notes\a.md" inside "\\server\share\notes" should be true
+    [32m✔[39m "\\server\share\notes-old\a.md" inside "\\server\share\notes" should be false
+    [32m✔[39m "/home/foo/Notes/a.md" inside "/home/foo/notes" should be false
+    [32m✔[39m "" inside "/home" should be false
+    [32m✔[39m "/home/a.md" inside "" should be false
+
+  Utility#localiseNumber()
+    [32m✔[39m should return 123,456,789 for 123456789
+    [32m✔[39m should return 143 for 143
+    [32m✔[39m should return 0 for 0
+    [32m✔[39m should return -14,320 for -14320
+    [32m✔[39m should return 9,482.23 for 9482.23
+    [32m✔[39m should return -23,476.66 for -23476.66
+
+  Utility#makeSearchRegex()
+    [32m✔[39m should return the regular expression /hello/i
+    [32m✔[39m should return the regular expression /\w/g
+    [32m✔[39m should return the regular expression /\/\\w\/abide/i
+    [32m✔[39m should return the regular expression /[a-zA-Z0-9]/
+    [32m✔[39m should return the regular expression /<a href="(.+?)">(.+?)<\/a>/
+
+  Utility#makeValidUri()
+    [32m✔[39m Input "file:///home/foo/documents/test.md" should return "safe-file:///home/foo/documents/test.md"
+    [32m✔[39m Input "http://www.example.com/" should return "http://www.example.com/"
+    [32m✔[39m Input "ftp://api.somelink.fm/api/test.php" should return "ftp://api.somelink.fm/api/test.php"
+    [32m✔[39m Input "//shared-host/docs/file.md" should return "safe-file:////shared-host/docs/file.md"
+    [32m✔[39m Input "file://./relative/file.md" should return "safe-file:///home/foo/documents/relative/file.md"
+    [32m✔[39m Input "github.com" should return "https://github.com/"
+    [32m✔[39m Input "www.zettlr.com" should return "https://www.zettlr.com/"
+    [32m✔[39m Input "/home/bar/documents/absolute.md" should return "safe-file:///home/bar/documents/absolute.md"
+    [32m✔[39m Input "/Users/user/Documents/test/code-file.json" should return "safe-file:///Users/user/Documents/test/code-file.json"
+    [32m✔[39m Input "./more/relative.md" should return "safe-file:///home/foo/documents/more/relative.md"
+    [32m✔[39m Input "another/relative.md" should return "safe-file:///home/foo/documents/another/relative.md"
+    [32m✔[39m Input "folder.bundle/file.md" should return "safe-file:///home/foo/documents/folder.bundle/file.md"
+    [32m✔[39m Input "gov.md/" should return "https://gov.md/"
+    [32m✔[39m Input "assets/Cover Letter.pdf" should return "safe-file:///home/foo/documents/assets/Cover%20Letter.pdf"
+    [32m✔[39m Input "file://folder.bundle/file.md" should return "safe-file:///home/foo/documents/folder.bundle/file.md"
+    [32m✔[39m Input "./folder.bundle/file.md" should return "safe-file:///home/foo/documents/folder.bundle/file.md"
+    [32m✔[39m Input "test-proto://www.example.com" should return "test-proto://www.example.com"
+
+  MarkdownAST#markdownToAST()
+    [32m✔[39m should: Parse pipe table correctly
+    [32m✔[39m should: Parse a minimal pipe table correctly
+    [32m✔[39m should: Parse a regular Markdown document correctly
+    [32m✔[39m should: Parse Blockquotes
+    [32m✔[39m should: Parse Admonitions
+
+  MarkdownAST#md2HTML()
+    [32m✔[39m should: Turns Markdown to HTML
+    [32m✔[39m should: Turns Markdown to HTML
+    [32m✔[39m should: Turns Markdown to HTML
+    [32m✔[39m should: Turns Markdown to HTML
+    [32m✔[39m should: Keeps literal curly braces at the end of a table cell
+    [32m✔[39m should: Keeps literal curly braces at the end of a paragraph
+    [32m✔[39m should: Treats the shorthand {-} like {.unnumbered}
+    [32m✔[39m should: Escapes double quotes from single-quoted attribute values
+    [32m✔[39m should: Keeps braces with an unterminated single quote literal
+    [32m✔[39m should: Accepts a class, a single-quoted value, and {-} together
+    [32m✔[39m should: Keeps long unquoted-value lookalikes literal without backtracking
+    [32m✔[39m should: Treats {--} like {-}, as Pandoc does
+    [32m✔[39m should: Accepts attributes without whitespace between them
+    [32m✔[39m should: Keeps the raw-format syntax {=html} literal outside code
+    [32m✔[39m should: Keeps consuming empty Pandoc attribute braces {}
+
+  MarkdownEditor#moveSection()
+    [32m✔[39m Move Sections: Test 1
+    [32m✔[39m Move Sections: Test 2
+    [32m✔[39m Move Sections: Test 3
+    [32m✔[39m Move Sections: Test 4
+
+  Pandoc#readerWriter()
+    [32m✔[39m Input "markdown-smart" should be parsed correctly
+    [32m✔[39m Input "markdown-smart+pipe_tables" should be parsed correctly
+    [32m✔[39m Input "markdown-pipe_tables-smart" should be parsed correctly
+    [32m✔[39m Input should be stringified correctly to "markdown-smart"
+    [32m✔[39m Input should be stringified correctly to "markdown+pipe_tables-smart"
+    [32m✔[39m Input should be stringified correctly to "markdown-smart-pipe_tables"
+
+  Citeproc#parseFileField()
+    [32m✔[39m JabRef relative path
+    [32m✔[39m JabRef with description and multiple files
+    [32m✔[39m JabRef POSIX absolute path
+    [32m✔[39m Zotero POSIX absolute path
+    [32m✔[39m Zotero Windows path (unescaped drive letter)
+    [32m✔[39m JabRef Windows path (escaped drive letter colon)
+    [32m✔[39m JabRef Windows path with forward slashes
+    [32m✔[39m JabRef Windows path with unescaped drive letter colon
+    [32m✔[39m BibLaTeX parser output (escaped colon turned into U+205F)
+    [32m✔[39m Escaped semicolon inside a file name
+    [32m✔[39m JabRef Windows path with escaped backslashes
+    [32m✔[39m Network share (escaped, as written by JabRef)
+    [32m✔[39m Empty entries are ignored
+    [32m✔[39m Empty field
+
+  Citeproc#isAbsoluteAnyPlatform()
+    [32m✔[39m "/home/me/a.pdf" should be absolute
+    [32m✔[39m "C:\Users\a.pdf" should be absolute
+    [32m✔[39m "c:/Users/a.pdf" should be absolute
+    [32m✔[39m "\\server\share\a.pdf" should be absolute
+    [32m✔[39m "relative/a.pdf" should be relative
+    [32m✔[39m "a.pdf" should be relative
+    [32m✔[39m "C:relative.pdf" should be relative
+
+  Utility#extractBibTexAttachments() with Windows paths
+    [32m✔[39m keeps absolute Windows paths from Zotero and JabRef intact
+    [32m✔[39m reads a Windows fileDirectory from the JabRef metadata
+
+  Utility#parsePandocAttributes()
+    [32m✔[39m should parse the attribute string "width=50%"
+    [32m✔[39m should parse the attribute string "{width=50%}"
+    [32m✔[39m should parse the attribute string " width = 50% "
+    [32m✔[39m should parse the attribute string "{ width= 50% }"
+    [32m✔[39m should parse the attribute string "{ width =50% }"
+    [32m✔[39m should parse the attribute string "{width=10}"
+    [32m✔[39m should parse the attribute string "{height=75}"
+    [32m✔[39m should parse the attribute string "{key="some long value"}"
+    [32m✔[39m should parse the attribute string "{key=some long value}"
+    [32m✔[39m should parse the attribute string "{key='some long value'}"
+    [32m✔[39m should parse the attribute string "{-}"
+    [32m✔[39m should parse the attribute string "{#intro -}"
+    [32m✔[39m should parse the attribute string "{key=some-value}"
+    [32m✔[39m should parse the attribute string "{#fig:overview}"
+    [32m✔[39m should parse the attribute string "{key='a"b'}"
+    [32m✔[39m should parse the attribute string "{.a key='x y' -}"
+    [32m✔[39m should parse the attribute string "{--}"
+    [32m✔[39m should parse the attribute string "{.fig.wide}"
+    [32m✔[39m should parse the attribute string "{-x}"
+    [32m✔[39m should parse the attribute string "{--x}"
+    [32m✔[39m should parse the attribute string "{-.foo#bar .foo -}"
+    [32m✔[39m should parse the attribute string "#some-id .class1 .class2 width=50% height=25 disabled=false style="font-size: 12px;""
+    [32m✔[39m should parse the attribute string "{#some-id .class1 unsupported-property style="font-size: 12px;"}"
+
+  Modules#PersistentDataContainer
+    [32m✔[39m should properly handle initialization
+    [32m✔[39m should return the same data as was provided
+    [32m✔[39m should correctly update stored data (125ms)
+    [32m✔[39m should not accept null or undefined as data
+    [32m✔[39m should throw an error for non-serializable data
+
+  Utility#pathDirname()
+    [32m✔[39m should return "C:\test\one" for "C:\test\one\two.md"
+    [32m✔[39m should return "C:\test" for "C:\test\one"
+    [32m✔[39m should return "/home/test/one" for "/home/test/one/two.md"
+    [32m✔[39m should return "/home/test" for "/home/test/one"
+    [32m✔[39m should return "test" for "test/one"
+    [32m✔[39m should return "test" for "test/one.md"
+    [32m✔[39m should return "." for "test.md"
+    [32m✔[39m should return "test" for "test\one.md"
+    [32m✔[39m should return "test" for "test\one"
+    [32m✔[39m should return "." for "./test"
+    [32m✔[39m should return ".." for "../test"
+    [32m✔[39m should return ".." for "..\test"
+    [32m✔[39m should return "." for ".\test"
+    [32m✔[39m should return "C:\" for "C:\"
+    [32m✔[39m should return "C:\" for "C:\Notes"
+    [32m✔[39m should return "/" for "/notes"
+    [32m✔[39m should return "/" for "/"
+    [32m✔[39m should return "\" for "\\"
+
+  Utility#isAbsolutePath()
+    [32m✔[39m should return true for "C:\test\one\two.md"
+    [32m✔[39m should return true for "C:\test\one"
+    [32m✔[39m should return true for "c:\test\one\two.md"
+    [32m✔[39m should return true for "c:\test\one"
+    [32m✔[39m should return true for "\\test\one\two.md"
+    [32m✔[39m should return true for "\\test\one"
+    [32m✔[39m should return true for "/home/test/one/two.md"
+    [32m✔[39m should return true for "/home/test/one"
+    [32m✔[39m should return false for "test/one"
+    [32m✔[39m should return false for "test/one.md"
+    [32m✔[39m should return false for "test.md"
+    [32m✔[39m should return false for "test\one.md"
+    [32m✔[39m should return false for "test\one"
+    [32m✔[39m should return false for "./test"
+    [32m✔[39m should return false for "../test"
+    [32m✔[39m should return false for "..\test"
+    [32m✔[39m should return false for ".\test"
+
+  Utility#relativePath()
+    [32m✔[39m should return "../../etc/images/test.png" for "/var/test/main.md" -> "/var/etc/images/test.png"
+    [32m✔[39m should return "..\.." for "C:\folder\one.md" -> "C:\"
+    [32m✔[39m should return "D:\assets\image.png" for "C:\assets\file.md" -> "D:\assets\image.png"
+    [32m✔[39m should return "../image.png" for "/var/test/main.md" -> "/var/test/image.png"
+    [32m✔[39m should return "..\image.png" for "C:\test\main.md" -> "C:\test\image.png"
+    [32m✔[39m should return "image.png" for "C:\test" -> "C:\test\image.png"
+    [32m✔[39m should return "image.png" for "/test" -> "/test/image.png"
+    [32m✔[39m should return "../GUI Tests/non-ascii image.md" for "README.md" -> "GUI Tests/non-ascii image.md"
+    [32m✔[39m should return "../an image with ümläuts.jpeg" for "non-ascii image.md" -> "an image with ümläuts.jpeg"
+
+  Utility#resolvePath()
+    [32m✔[39m should return "/var/etc/images/test.png" for "/var/test/main.md" -> "../../etc/images/test.png"
+    [32m✔[39m should return "C:\" for "C:\folder\one.md" -> "..\.."
+    [32m✔[39m should return "D:\assets\image.png" for "C:\assets\file.md" -> "D:\assets\image.png"
+    [32m✔[39m should return "/var/test/image.png" for "/var/test/main.md" -> "../image.png"
+    [32m✔[39m should return "C:\test\image.png" for "C:\test\main.md" -> "..\image.png"
+    [32m✔[39m should return "C:\test\image.png" for "C:\test" -> "image.png"
+    [32m✔[39m should return "/test/image.png" for "/test" -> "image.png"
+    [32m✔[39m should return "GUI Tests/non-ascii image.md" for "README.md" -> "../GUI Tests/non-ascii image.md"
+    [32m✔[39m should return "an image with ümläuts.jpeg" for "non-ascii image.md" -> "../an image with ümläuts.jpeg"
+
+  Utility#replaceLinks()
+    [32m✔[39m should replace "Zettelkasten.md" with "Zettelkasten (Luhmann).md"
+    [32m✔[39m should replace "Zettelkasten (Luhmann).md" with "Zettelkasten.md"
+
+  Utility#replaceLinks()
+    [32m✔[39m should replace the variables in "%Y-%M-%D" with "2017-12-26"
+    [32m✔[39m should replace the variables in "%h:%m:%s" with "21:12:00"
+    [32m✔[39m should replace the variables in "Week %W, '%y" with "Week 52, '17"
+    [32m✔[39m should replace the variables in "Zettlr was released at %X" with "Zettlr was released at 1514319120"
+
+  Utility#replaceTags()
+    [32m✔[39m should replace the tag "one tag" with "A new keyword"
+    [32m✔[39m should replace the tag "second-tag" with "new-keyword"
+    [32m✔[39m should replace the tag "second-tag" with "New keyword"
+    [32m✔[39m should replace the tag "one tag" with "one-tag"
+    [32m✔[39m should replace the tag "Mixed-case-Tag" with "all-lowercase-tag"
+
+  Utility#safeAssign()
+    [32m✔[39m should return a properly merged object
+    [32m✔[39m should return a properly merged object
+    [32m✔[39m should return a properly merged object
+    [32m✔[39m should return a properly merged object
+    [32m✔[39m should return a properly merged object
+
+  Utility#shortenUrlVisually()
+    [32m✔[39m should shorten URL to 'www.cambridge.org/…ls/philosophy-of-science/issue/F854E266F79EA9FC1D8EA585021FC72F'
+    [32m✔[39m should shorten URL to 'https://en.wikipedia.org/wiki/Marxist_literary_criticism'
+
+  MarkdownEditor#template2snippet()
+    [32m✔[39m 1) should correctly parse the snippet template
+    [32m✔[39m 2) should correctly parse the snippet template
+    [32m✔[39m 3) should correctly parse the snippet template
+    [32m✔[39m 4) should correctly parse the snippet template
+    [32m✔[39m 5) should correctly parse the snippet template
+    [32m✔[39m 6) should correctly parse the snippet template
+    [32m✔[39m 7) should correctly parse the snippet template
+    [32m✔[39m 8) should correctly parse the snippet template
+
+  TableEditor#addRowAfter()
+    [32m✔[39m Should place the cursor in the new row when the cursor is in the last row
+    [32m✔[39m Should place the cursor in the new row when the cursor is at the very end of the document
+    [32m✔[39m Should place the cursor in the new row when the cursor is in the header row
+
+  MarkdownEditor#headingLevelAt()
+    [32m✔[39m detects ATX headings
+    [32m✔[39m returns 0 for paragraphs and empty lines
+    [32m✔[39m ignores "#" inside code blocks
+    [32m✔[39m detects setext headings on both lines
+    [32m✔[39m works at the very end of a heading line
+
+  MarkdownEditor#toolbar commands
+    [32m✔[39m maps every heading level to an existing command
+    [32m✔[39m returns false for unknown commands
+    [32m✔[39m turns a paragraph into a heading
+    [32m✔[39m changes the level of an existing heading
+    [32m✔[39m turns a heading back into a paragraph and keeps the cursor on the text
+    [32m✔[39m removes blockquote markup when changing the block style
+    [32m✔[39m applies a heading to every selected line
+    [32m✔[39m makes the selection bold
+    [32m✔[39m creates bulleted and numbered lists
+    [32m✔[39m inserts a footnote into an empty document (used to throw)
+    [32m✔[39m inserts a footnote into a one-line document
+    [32m✔[39m undoes and redoes the last change
+
+  MarkdownEditor#addSpacesAroundEmdashes()
+    [32m✔[39m given "blush—curious" ➡️ "blush — curious"
+    [32m✔[39m given "blush —curious" ➡️ "blush — curious"
+    [32m✔[39m given "blush— curious" ➡️ "blush — curious"
+    [32m✔[39m given text with no emdashes and no selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with no emdashes and all the text is selected then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with emdashes that already have the correct spacing then no transaction is dispatched
+    [32m✔[39m given text with emdashes that need spacing but the emdash-y bit is not in the selected text then no transaction is dispatched because nothing is selected
+
+  MarkdownEditor#curlQuotes()
+    [32m✔[39m given "He said "hello" to her" ➡️ "He said “hello” to her"
+    [32m✔[39m given "He said 'hello' to her" ➡️ "He said ‘hello’ to her"
+    [32m✔[39m given ""Hello" ➡️ "“Hello"
+    [32m✔[39m given "He said ("hello")" ➡️ "He said (“hello”)"
+    [32m✔[39m given "He said-"hello"" ➡️ "He said-“hello”"
+    [32m✔[39m given ""It's here," he said" ➡️ "“It’s here,” he said"
+    [32m✔[39m given "He said"hello"to her" ➡️ "He said”hello”to her"
+    [32m✔[39m given a partial selection, converts quotes only inside the selection
+    [32m✔[39m given a contraction, converts apostrophe to closing single quote
+    [32m✔[39m given a quote after newline, uses opening quote
+    [32m✔[39m given mixed straight and curly quotes, converts only straight quotes
+    [32m✔[39m given no quotes and no selection then no transaction is dispatched
+    [32m✔[39m given quotes but no selection then no transaction is dispatched
+    [32m✔[39m given only curly quotes, no transaction is dispatched
+
+  MarkdownEditor#convertDoubleQuotesToSingleQuotes()
+    [32m✔[39m given ""I love you," said Elric" ➡️ "'I love you,' said Elric"
+    [32m✔[39m given """"" ➡️ "'''"
+    [32m✔[39m given """ ➡️ "'"
+    [32m✔[39m given text with no double quotes and no selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with no double quotes and all the text is selected then no transaction is dispatched because nothing is selected
+
+  MarkdownEditor#italicsToQuotes()
+    [32m✔[39m given "_Cultures in Orbit_" ➡️ ""Cultures in Orbit""
+    [32m✔[39m given "*Cultures in Orbit*" ➡️ ""Cultures in Orbit""
+    [32m✔[39m given "_Cultures in Orbit_ and _Cultures in Orbit_" ➡️ ""Cultures in Orbit" and "Cultures in Orbit""
+    [32m✔[39m given "*Cultures in Orbit* and _Cultures in Orbit_" ➡️ ""Cultures in Orbit" and "Cultures in Orbit""
+    [32m✔[39m given "_Cultures **in** Orbit_" ➡️ ""Cultures **in** Orbit""
+    [32m✔[39m given "There are no italicized regions in this text" no transaction is dispatched
+    [32m✔[39m given "There are no italicized regions but there is a rogue _ character" no transaction is dispatched
+    [32m✔[39m given "There are no italicized regions but there is a rogue * character" no transaction is dispatched
+    [32m✔[39m given text with no italicized regions and no selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with an italicized region using "_" but that region is not in the selected text then no transaction is dispatched
+    [32m✔[39m given text with an italicized region using "*" but that region is not in the selected text then no transaction is dispatched
+
+  MarkdownEditor#quotesToItalics()
+    [32m✔[39m given ""Cultures in Orbit"" ➡️ "_Cultures in Orbit_"
+    [32m✔[39m given ""Cultures in Orbit" and "Cultures in Orbit"" ➡️ "_Cultures in Orbit_ and _Cultures in Orbit_"
+    [32m✔[39m given ""Cultures in Orbit"" ➡️ "*Cultures in Orbit*"
+    [32m✔[39m given ""Cultures in Orbit" and "Cultures in Orbit"" ➡️ "*Cultures in Orbit* and *Cultures in Orbit*"
+    [32m✔[39m given text with no quoted regions and no selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with a quoted region but that region is not in the selected text then no transaction is dispatched
+
+  MarkdownEditor#removeLineBreaks()
+    [32m✔[39m given "How\nhappy I am that I am gone!" ➡️ "How happy I am that I am gone!"
+    [32m✔[39m given "How    \n  happy I am that I am gone!" ➡️ "How happy I am that I am gone!"
+    [32m✔[39m given "How \n happy  \nI\nam \n                that I am gone!" ➡️ "How happy I am that I am gone!"
+    [32m✔[39m given text with no line breaks and no selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with line breaks but that region is not in the selected text then no transaction is dispatched
+
+  MarkdownEditor#removeSpacesAroundEmdashes()
+    [32m✔[39m given "blush — curious" ➡️ "blush—curious"
+    [32m✔[39m given "blush —curious" ➡️ "blush—curious"
+    [32m✔[39m given "blush— curious" ➡️ "blush—curious"
+    [32m✔[39m given "blush      —      curious" ➡️ "blush—curious"
+    [32m✔[39m given text with no emdashes and no selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with no emdashes and all the text is selected then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with emdashes that are already unspaced then no transaction is dispatched
+    [32m✔[39m given text with emdashes that need unspacing but the emdash-y bit is not in the selected text then no transaction is dispatched because nothing is selected
+
+  MarkdownEditor#singleQuotesToDouble()
+    [32m✔[39m given "'I love you,' said Elric" ➡️ ""I love you," said Elric"
+    [32m✔[39m given "'''" ➡️ """""
+    [32m✔[39m given "'" ➡️ """
+    [32m✔[39m given text with no single quotes and no selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with no single quotes and all the text is selected then no transaction is dispatched because nothing is selected
+
+  MarkdownEditor#straightenQuotes()
+    [32m✔[39m given "“ ‘ ’ ”" ➡️ "" ' ' ""
+    [32m✔[39m given " “ ‘ ’ ”“ ‘ ’ ”“ ‘ ’ ” " ➡️ " " ' ' "" ' ' "" ' ' " "
+    [32m✔[39m given "Ein „deutscher Testsatz mit ‚Anführungszeichen‘.“" ➡️ "Ein "deutscher Testsatz mit 'Anführungszeichen'.""
+    [32m✔[39m given "Un «exemple de phrase en français» avec des ‹guillemets›." ➡️ "Un "exemple de phrase en français" avec des 'guillemets'."
+    [32m✔[39m given "En svensk ”exempelmening med ’citattecken’”." ➡️ "En svensk "exempelmening med 'citattecken'"."
+    [32m✔[39m given "I'm lacking the language skills, but 「Japanese」 or 『Taiwanese』 quotation marks." ➡️ "I'm lacking the language skills, but "Japanese" or 'Taiwanese' quotation marks."
+    [32m✔[39m given text with no quotes and no selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with no quotes and all the text is selected then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with curly quotes but those quotes are not in the selected text then no transaction is dispatched because nothing is selected
+
+  MarkdownEditor#stripDuplicateSpaces()
+    [32m✔[39m given "Duplicate (  ) spaces" ➡️ "Duplicate ( ) spaces"
+    [32m✔[39m given "Duplicate (  ) spaces and again (     ) and again (  ) " ➡️ "Duplicate ( ) spaces and again ( ) and again ( ) "
+    [32m✔[39m given "There are no duplicate spaces in this text" no transaction is dispatched
+    [32m✔[39m given "No duplicate spaces but 	 		 there are duplicate tabs" no transaction is dispatched
+    [32m✔[39m given text with no duplicate spaces and no selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with two duplicate spaces but those dupes are not in the selected text then no transaction is dispatched
+
+  MarkdownEditor#toDoubleQuotes()
+    [32m✔[39m given "Oh 'such' joy" ➡️ "Oh "such" joy"
+    [32m✔[39m given "Oh `such` joy" ➡️ "Oh "such" joy"
+    [32m✔[39m given "Oh `such` joy & Oh `such` joy" ➡️ "Oh "such" joy & Oh "such" joy"
+    [32m✔[39m given text with no quotes of any kind and no selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text with no quotes of any kind and all text is selected then no transaction is dispatched
+    [32m✔[39m given text with an unpaired single quote and all text is selected then no transaction is dispatched
+    [32m✔[39m given text with an unpaired backtick and all text is selected then no transaction is dispatched
+    [32m✔[39m given text with paired backticks but those backticks are not in the selected text then no transaction is dispatched
+    [32m✔[39m given text with paired single quotes but those backticks are not in the selected text then no transaction is dispatched
+
+  MarkdownEditor#toSentenceCase()
+    [32m✔[39m given "A Review of the Literature" ➡️ "A review of the literature"
+    [32m✔[39m given "a" ➡️ "A"
+    [32m✔[39m given "WRITE ONE SAMPLE SENTENCE TO EXEMPLIFY THIS." ➡️ "Write one sample sentence to exemplify this."
+    [32m✔[39m given text and no selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text but the relevant text is not in the selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text that is already in sentence case then no transaction is dispatched because nothing is selected
+
+  MarkdownEditor#toTitleCase()
+    [32m✔[39m given "A review of the literature" ➡️ "A Review Of The Literature"
+    [32m✔[39m given "a" ➡️ "A"
+    [32m✔[39m given "A review ✌️ of The Literature" ➡️ "A Review ✌️ Of The Literature"
+    [32m✔[39m given "A review of ह Literature" ➡️ "A Review Of ह Literature"
+    [32m✔[39m given text and no selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text but the relevant text is not in the selected text then no transaction is dispatched because nothing is selected
+    [32m✔[39m given text that is already in title case then no transaction is dispatched because nothing needs changing
+
+  MarkdownEditor#zapGremlins()
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips individual control character"
+    [32m✔[39m strips multiple control characters in sequence
+    [32m✔[39m strips only control characters leaving other text as-is
+    [32m✔[39m text with just spaces, tabs, page breaks and line breaks is left as-is
+
+
+  500 passing (379ms)
+

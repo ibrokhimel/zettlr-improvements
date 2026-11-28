@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.key
+node_modules/
+__pycache__/
+.venv/
+venv/
+dist/
+build/
+*.log
+
+# The Zettlr clone is its own repo: https://github.com/ibrokhimel/Zettlr/tree/improvements
+upstream/
+# Evidence logs are part of the submission
+!docs/*.log
